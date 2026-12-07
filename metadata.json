@@ -1,0 +1,6 @@
+{
+  "name": "Dental Health Clinic — Mukundapur, Kolkata",
+  "description": "Complete dental care in Mukundapur, Kolkata. Root canal treatment, teeth cleaning, dental fillings, and patient-focused consultations with Dr. Suman Maiti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
